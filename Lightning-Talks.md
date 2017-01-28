@@ -10,7 +10,7 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 Lightning talk sessions are offered on Saturday/Day 2 and Sunday/Day 3 of the event. Each lightning talk has a slot of 5 minutes including setup. Each session starts at 12:45 pm and ends at 2:00 pm.
 
 ##Registration##
-Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible. The conditions to give a talk are:
+Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
 
 **To submit your own Lightning Talk, there are several steps necessary:**
 
@@ -21,7 +21,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 
 **Some more rules:**
 
-* Only one lightning talk per person per day
+* Only one lightning talk per person/project/group per day
 * PDF slides only
 * Final time slot assignment only if we have slides. Preliminary slides are okay, you can update your slides until 12:00 pm on the day before the talk.
 
