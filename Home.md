@@ -1,4 +1,4 @@
-Welcome to the 2017.fossasia.org wiki!
+Welcome to the [FOSSASIA Summit 2017](http://2017.fossasia.org) wiki!
 
 ##Quick Links##
 * [[Lightning Talks|Lightning Talks]]
