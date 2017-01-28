@@ -4,7 +4,7 @@ Please add your lightning talk for the [FOSSASIA Summit 2017](http://2017.fossas
 [Lightning Talks](http://en.wikipedia.org/wiki/Lightning_Talk) are short lectures (almost) any congress participant may give!
 
 ##Content##
-Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, system or technique! Pitch your projects and ideas or try to rally a crew of people to your party or assembly! Whatever you bring, make it quick! 
+Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, software, hardware, system or technique! Pitch your projects and ideas or try to rally a crew of people to join you! Whatever you bring, make it quick! 
 
 ##Schedule##
 Lightning talk sessions are offered on Saturday/Day 2 and Sunday/Day 3 of the event. Each session starts at 12:45 pm and ends at 2:00 pm.
