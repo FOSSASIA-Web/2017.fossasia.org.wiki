@@ -1,4 +1,4 @@
-Please add your lightning talk here.
+Please add your lightning talk for the [FOSSASIA Summit 2017](http://2017.fossasia.org) here.
 
 ##Description##
 [Lightning Talks](http://en.wikipedia.org/wiki/Lightning_Talk) are short lectures (almost) any congress participant may give!
