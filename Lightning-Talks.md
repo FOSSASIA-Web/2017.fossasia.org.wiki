@@ -12,7 +12,7 @@ Lightning talk sessions are offered on Saturday/Day 2 and Sunday/Day 3 of the ev
 ##Registration##
 Lightning talk registration is open! Just enter your information on this Wiki page below. There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible. The conditions to give a talk are: Only one lightning talk per person per day and each lightning talk needs to have slides uploaded in pdf format only.
 
-###To submit your own Lightning Talk, there are several steps necessary:###
+**To submit your own Lightning Talk, there are several steps necessary:**
 
 1. Sign up as a user of this wiki ("Create account" link on the top right of the page)
 2. Fill in details here that describes your Lightning Talk
