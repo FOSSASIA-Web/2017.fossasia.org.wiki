@@ -6,10 +6,20 @@ Please add your lightning talk here.
 ##Content##
 Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, system or technique! Pitch your projects and ideas or try to rally a crew of people to your party or assembly! Whatever you bring, make it quick! 
 
-##Registration##
-Lightning talk registration is open! Just enter your information on this Wiki page below. There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
-
 ##Schedule##
 Lightning talk sessions are offered on Saturday/Day 2 and Sunday/Day 3 of the event. Each session starts at 12:45 pm and ends at 2:00 pm.
 
+##Registration##
+Lightning talk registration is open! Just enter your information on this Wiki page below. There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible. The conditions to give a talk are: Only one lightning talk per person per day and each lightning talk needs to have slides uploaded in pdf format only.
 
+###To submit your own Lightning Talk, there are several steps necessary:###
+
+1. Sign up as a user of this wiki ("Create account" link on the top right of the page)
+2. Fill in details here that describes your Lightning Talk
+3. Upload your slides somewhere and place a link to the slides into the form
+4. One week before the event: Ensure the details are correct and the pdf is working
+
+**Some more rules:**
+
+* PDF slides only
+* Final time slot assignment only if we have slides. Prelimininary slides are okay, you can update your slides until 20:00 on the day before the talk.
