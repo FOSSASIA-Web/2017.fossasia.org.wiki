@@ -11,4 +11,7 @@ As this website is part of a wiki you can contribute information, too. Login or 
 
 ##NEWS##
 Blog: [http://blog.fossasia.org](http://blog.fossasia.org)
+
 Twitter: [@fossasia](https://twitter.com/fossasia)
+
+Loklak: [FOSSASIA at loklak](http://loklak.net/search?query=fossasia)
