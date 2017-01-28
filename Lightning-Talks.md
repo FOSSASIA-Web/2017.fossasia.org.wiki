@@ -24,3 +24,9 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 * Only one lightning talk per person per day
 * PDF slides only
 * Final time slot assignment only if we have slides. Prelimininary slides are okay, you can update your slides until 12:00 pm on the day before the talk.
+
+***
+
+| Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+|---|---|---|---|---|---|
+| Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
