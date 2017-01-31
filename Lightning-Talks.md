@@ -32,7 +32,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 |---|---|---|---|---|---|---|
 | 12:45 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 12:50 | Developing RV32G Processor model  | Pavani Tripathi  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 12:55 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 12:55 | Libreoffice Community | Jaskaran Veer Singh  |  Introduction to the code base, community and opportunities in Libreoffice | Session Tags  |  Session Links | Session Slides |
 | 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:05 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
