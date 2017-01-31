@@ -41,7 +41,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:25 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:30 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:35 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:40 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 1:40 | FOSS For Society  | Surit Babu Aryal  |  FOSS for everyone | FOSS | https://drive.google.com/drive/folders/0B1oWu_SOq8wwVWpSRUpqMUhSRVE?usp=sharing |
 | 1:45 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:50 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 ***
