@@ -36,7 +36,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:05 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:15 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 1:15 | Cloud Computing and Good Governance  | Raj Kumar Maurya  |  Cloud computing acting as a resource for innovations.  | Open Source, research, Governance  |  Session Links | Session Slides |
 | 1:20 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:25 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:30 | Libre Studio  | Lahiru Pathirage  |  Talk Description | Session Tags  |  Session Links | Session Slides |
