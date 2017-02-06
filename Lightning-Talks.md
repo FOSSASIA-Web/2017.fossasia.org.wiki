@@ -34,7 +34,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 12:50 | Developing RV32G Processor model  | Pavani Tripathi  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 12:55 | Libreoffice Community | Jaskaran Veer Singh  |  Introduction to the code base, community and opportunities in Libreoffice | Session Tags  |  Session Links | Session Slides |
 | 1:00 | Leveraging mobile app development with Kony  | Damini Satya  |  All about rapid mobile app development tools | mobile development  |  http://www.kony.com/get-started | http://www.kony.com/get-started |
-| 1:05 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 1:05 | Code Injection in android  | Mohammad Umair  |  How the behaviour of an existing apk can be modified | android, hacking, reverse engineering  |  Session Links | Session Slides |
 | 1:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:15 | Cloud Computing and Good Governance  | Raj Kumar Maurya  |  Cloud computing acting as a resource for innovations.  | Open Source, research, Governance  |  https://drive.google.com/drive/folders/0B7OsE86fzjU-dm03Qms2cDkxaTA?usp=sharing | Session Slides |
 | 1:20 | Best practices in Backend Development   | Jayanth Chandra| Outlines the best development practices for Backend Developement | Startups |  Session Links | Session Slides |
