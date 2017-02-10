@@ -30,7 +30,8 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ###Lightning Talks - Saturday Day 2###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 12:45 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 12:45 | On Demand Economy 
+  | Samar Singla  |  Bridging the gap in Income Inequalities  | Startup  |  Session Links | Session Slides |
 | 12:50 | Developing RV32G Processor model  | Pavani Tripathi  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 12:55 | Libreoffice Community | Jaskaran Veer Singh  |  Introduction to the code base, community and opportunities in Libreoffice | Session Tags  |  Session Links | Session Slides |
 | 1:00 | Leveraging mobile app development with Kony  | Damini Satya  |  All about rapid mobile app development tools | mobile development  |  http://www.kony.com/get-started | http://www.kony.com/get-started |
