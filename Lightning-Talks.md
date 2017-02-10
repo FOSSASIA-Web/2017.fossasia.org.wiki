@@ -49,7 +49,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ###Lightning Talks - Sunday Day 3###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 12:45 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 12:45 | Loklak and Susi - Building NL interfaces using Social Media data  | Shiven Mian  |  Introduction to Loklak Architecture and Susi integration | Social Media, NLP  |  Session Links | Session Slides |
 | 12:50 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 12:55 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
