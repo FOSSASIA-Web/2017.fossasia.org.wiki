@@ -32,7 +32,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 |---|---|---|---|---|---|---|
 | 12:45 | On Demand Economy | Samar Singla  |  Bridging the gap in Income Inequalities  | Startup  |  Session Links | Session Slides |
 | 12:50 | Developing RV32G Processor model  | Pavani Tripathi  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 12:55 | Talk Title | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 12:55 | FreedomBox | Nikhil Rayaprolu  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | https://drive.google.com/file/d/0B51VSnCzGPLfZGpiendMT2RUTm8/view?usp=sharing |
 | 1:00 | Requirements Bazaar  | István Koren  | Connecting End Users with Developers | Innovation, End Users  |  https://requirements-bazaar.org | Session Slides |
 | 1:05 | Code Injection in android  | Mohammad Umair  |  How the behaviour of an existing apk can be modified | android, hacking, reverse engineering  |  Session Links | Session Slides |
 | 1:10 | GSoC 2016 with PublicLab and Open Source Outreach  | Ananya Maiti  |  Talk Description | Open Source, Ruby on Rails, web,CMS, Software outreach  |  https://goo.gl/H8tr9w | Session Slides |
