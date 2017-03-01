@@ -49,7 +49,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ###Lightning Talks - Sunday Day 3###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 12:45 | Brave Browser & Communities  | Akshay Tiwari  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  www.brave.com | Session Slides |
+| 12:45 | Brave Browser & Communities  | Akshay Tiwari  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  www.brave.com | goo.gl/1vnHTs |
 | 12:50 | Introducing Gdeploy | Devyani Kota  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing |
 | 12:55 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
