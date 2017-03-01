@@ -58,7 +58,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:15 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:20 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:25 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:30 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 1:30 | The Iota of IoT  | Prabhanshu Attri  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
 | 1:35 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:40 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:45 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
