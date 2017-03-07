@@ -39,7 +39,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:15 | Cloud Computing and Good Governance  | Raj Kumar Maurya  |  Cloud computing acting as a resource for innovations.  | Open Source, research, Governance  |  Session Links | [Session Slides](https://drive.google.com/drive/folders/0B7OsE86fzjU-dm03Qms2cDkxaTA?usp=sharing) |
 | 1:20 | Best practices in Backend Development   | Jayanth Chandra| Outlines the best development practices for Backend Developement | Startups |  Session Links | Session Slides |
 | 1:25 | Introducing Gnowbe  | Roslina Chai |  Technology That Augments Learning Experiences | Startup  |  Session Links | Session Slides |
-| 1:30 | Libre Studio  | Lahiru Pathirage  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 1:30 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:35 | DigiKam  | Swati Lodha  | GSoC'16 project  | Open Source  |  Session Links | Session Slides |
 | 1:40 | FOSS For Society  | Surit Babu Aryal  |  FOSS for everyone | FOSS | Session Links | [Session Slides](https://drive.google.com/drive/folders/0B1oWu_SOq8wwVWpSRUpqMUhSRVE?usp=sharing)
 | 1:45 | Ubuntu Mirroring  | Daniel J Blueman  | Many countries don't have Ubuntu mirrors, and we can help! | Linux, Ubuntu, FOSS |  |  |
