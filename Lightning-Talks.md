@@ -51,7 +51,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 |---|---|---|---|---|---|---|
 | 12:45 | Brave Browser & Communities  | Akshay Tiwari  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  [brave.com](www.brave.com) | [Slides](goo.gl/1vnHTs) |
 | 12:50 | Introducing Gdeploy | Devyani Kota  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing) |
-| 12:55 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 12:55 | GNU Taler  | sva | Taler is an electronic payment system that's like cash: Taxable for merchants; anonymous for users. It uses electronic coins in existing currencies (e.g. SGD, INR or bitcoins). | currency, crypto, open source, free software, GNU |  [taler.net](http://taler.net) | Session Slides |
 | 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:05 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 1:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
