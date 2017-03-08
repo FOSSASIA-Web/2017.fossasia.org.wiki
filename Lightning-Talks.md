@@ -31,7 +31,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 
 ***
 ##Schedule##
-###Lightning Talks - Saturday Day 2###
+###Lightning Talks - Saturday Day 2 (Mixed Track/Different Topics)###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 12:45 | On Demand Economy | Samar Singla  |  Bridging the gap in Income Inequalities  | Startup  |  Session Links | Session Slides |
@@ -53,7 +53,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 2:05 | The Iota of IoT  | Prabhanshu Attri  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
 ***
 
-###Lightning Talks - Sunday Day 3###
+###Lightning Talks - Sunday Day 3 (Blockchain and Co.)###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 1:00 | GNU Taler  | sva | Taler is an electronic payment system that's like cash: Taxable for merchants; anonymous for users. It uses electronic coins in existing currencies (e.g. SGD, INR or bitcoins). | currency, crypto, open source, free software, GNU |  [taler.net](http://taler.net) | Session Slides |
