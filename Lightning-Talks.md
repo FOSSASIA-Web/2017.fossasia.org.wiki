@@ -56,9 +56,8 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ###Lightning Talks - Sunday Day 3 (Blockchain and Co.)###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 1:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:20 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | Gaurang Torvekar  |  Talk Description | Blockchain, Validation  |  Session Links | Session Slides |
-| 1:40 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 1:50 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 2:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 2:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 2:20 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 2:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | Gaurang Torvekar  |  Talk Description | Blockchain, Validation  |  Session Links | Session Slides |
+| 2:45 |  COMIT - super blockchain network that allows for instant transactions which are enforced using off-chain smart contracts | Toby Hoenisch  |  Talk Description | Session Tags  |  Session Links | Session Slides |
