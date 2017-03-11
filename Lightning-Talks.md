@@ -58,6 +58,6 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 |---|---|---|---|---|---|---|
 | 2:00 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
 | 2:10 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 2:20 | Talk Title  | Talk Speaker  |  Talk Description | Session Tags  |  Session Links | Session Slides |
+| 2:20 | My journey with Open Event Project and CodeHeat | Shubham Padia  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
 | 2:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | Gaurang Torvekar  |  Talk Description | Blockchain, Validation  |  Session Links | Session Slides |
 | 2:45 |  COMIT - super blockchain network that allows for instant transactions which are enforced using off-chain smart contracts | Toby Hoenisch  |  Talk Description | Session Tags  |  Session Links | Session Slides |
