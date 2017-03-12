@@ -47,7 +47,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:35 | DigiKam  | Swati Lodha  | GSoC'16 project  | Open Source  |  Session Links | Session Slides |
 | 1:40 | FOSS For Society  | Surit Babu Aryal  |  FOSS for everyone | FOSS | Session Links | [Session Slides](https://drive.google.com/drive/folders/0B1oWu_SOq8wwVWpSRUpqMUhSRVE?usp=sharing)
 | 1:45 | Ubuntu Mirroring  | Daniel J Blueman  | Many countries don't have Ubuntu mirrors, and we can help! | Linux, Ubuntu, FOSS |  |  |
-| 1:50 | hillhacks 2017  | Philip Paeps  |  Hacking and making in the Himalayas | Untagged session |  [hillhacks 2017](https://hillhacks.in/) | [Session slides](https://trouble.is/~philip/20170312-hh-fossasia.pdf |
+| 1:50 | hillhacks 2017  | Philip Paeps  |  Hacking and making in the Himalayas | Untagged session |  [hillhacks 2017](https://hillhacks.in/) | [Session slides](https://trouble.is/~philip/20170312-hh-fossasia.pdf) |
 | 1:55 | Brave Browser & Communities  | Akshay Tiwari  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  [brave.com](www.brave.com) | [Slides](goo.gl/1vnHTs) |
 | 2:00 | Introducing Gdeploy | Devyani Kota  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing) |
 | 2:05 | The Iota of IoT  | Prabhanshu Attri  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
