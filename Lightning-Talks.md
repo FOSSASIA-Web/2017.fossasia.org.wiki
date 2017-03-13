@@ -52,7 +52,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:55 | Introducing Gdeploy | [Devyani Kota](https://github.com/devyanikota)  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing) |
 | 2:00 | The Iota of IoT  | [Prabhanshu Attri](https://github.com/PrabhanshuAttri)  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
 | 2:05 | CodeHeat experience | [Mayank Tripathi](https://github.com/mayank408)  | Susi AI and android app | Susi Android, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
-| 2:10 | My journey with Open Event Project and CodeHeat | [Shubham Padia](https://github.com/shubham-padia)  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | (Session slides)[https://drive.google.com/file/d/0B4QOPz1jM7jQTzVtNERQVkRPVGM/view?usp=drivesdk] |
+| 2:10 | My journey with Open Event Project and CodeHeat | [Shubham Padia](https://github.com/shubham-padia)  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | [Session slides](https://drive.google.com/file/d/0B4QOPz1jM7jQTzVtNERQVkRPVGM/view?usp=drivesdk) |
 ***
 
 ###Lightning Talks - Sunday Day 3 (Blockchain and Co.)###
