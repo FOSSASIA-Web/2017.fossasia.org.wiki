@@ -11,7 +11,7 @@ Lightning talk sessions are taking place on Saturday/Day 2 (general lightning ta
 
 The lightning talks on Saturday have a slot of 5 minutes including setup. The blockchain talks have 10 minutes including setup on Sunday.
 
-On Saturday sessions start at 12:45 pm and end at 2:05 pm. On Sunday sessions start at 2:00pm until 3:00pm.
+On Saturday sessions start at 12:45 pm and end at 2:05 pm. On Sunday sessions start at 2:30pm until 3:00pm.
 
 ##Registration##
 Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
@@ -51,12 +51,12 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:55 | Brave Browser & Communities  | Akshay Tiwari  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  [brave.com](www.brave.com) | [Slides](goo.gl/1vnHTs) |
 | 2:00 | Introducing Gdeploy | Devyani Kota  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing) |
 | 2:05 | The Iota of IoT  | Prabhanshu Attri  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
+| 2:10 | CodeHeat experience | Mayank Tripathi  | Susi AI and android app | Susi Android, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
+| 2:15 | My journey with Open Event Project and CodeHeat | Shubham Padia  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
 ***
 
 ###Lightning Talks - Sunday Day 3 (Blockchain and Co.)###
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 2:20 | My journey with Open Event Project and CodeHeat | Shubham Padia  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
 | 2:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | Gaurang Torvekar  |  Talk Description | Blockchain, Validation  |  Session Links | Session Slides |
 | 2:45 |  COMIT - super blockchain network that allows for instant transactions which are enforced using off-chain smart contracts | Toby Hoenisch  |  Talk Description | Session Tags  |  Session Links | Session Slides |
-| 2:55 | CodeHeat experience | Mayank Tripathi  | Susi AI and android app | Susi Android, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
