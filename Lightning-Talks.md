@@ -1,19 +1,19 @@
 Please add your lightning talk for the [FOSSASIA](http://2017.fossasia.org) Summit 2017 [here](#schedule).
 
-##Description##
+## Description
 [Lightning Talks](http://en.wikipedia.org/wiki/Lightning_Talk) are short lectures (almost) any conference participant may give!
 
-##Content##
+## Content
 Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, software, hardware, system or technique! Pitch your projects and ideas or try to rally a crew of people to join you! Whatever you bring, make it quick! 
 
-##Timeslots##
+## Timeslots
 Lightning talk sessions are taking place on Saturday/Day 2 (general lightning talks) and Sunday/Day 3 (talks about Blockchain) of the event. 
 
 The lightning talks on Saturday have a slot of 5 minutes including setup. The blockchain talks have 10 minutes including setup on Sunday.
 
 On Saturday sessions start at 12:45 pm and end at 2:05 pm. On Sunday sessions start at 2:30pm until 3:00pm.
 
-##Registration##
+## Registration
 Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
 
 **To submit your own Lightning Talk, there are several steps necessary:**
@@ -30,8 +30,8 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 * Final time slot assignment only if we have slides. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
 
 ***
-##Schedule##
-###Lightning Talks - Saturday Day 2 (Mixed Track/Different Topics)###
+## Schedule
+### Lightning Talks - Saturday Day 2 (Mixed Track/Different Topics)
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 12:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
@@ -39,7 +39,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 12:50 | FreedomBox | [Nikhil Rayaprolu](https://github.com/nikhilrayaprolu)  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | [Session Slides](https://drive.google.com/file/d/0B51VSnCzGPLfZGpiendMT2RUTm8/view?usp=sharing) |
 | 12:55 | Requirements Bazaar  | [István Koren](https://github.com/istvank)  | Connecting End Users with Developers | Innovation, End Users  |  [requirements-bazaar.org](https://requirements-bazaar.org) | [Session Slides](http://dbis.rwth-aachen.de/~koren/ReqBaz.FOSSASIA.2017-03-18.pdf) |
 | 1:00 | Code Injection in android  | [Mohammad Umair](https://github.com/omerjerk)  |  How the behaviour of an existing apk can be modified | android, hacking, reverse engineering  |  Session Links | Session Slides |
-| 1:05 | GSoC 2016 with PublicLab and Open Source Outreach  | [Ananya Maiti](https://github.com/ananyo2012)  |  About the publiclab.org CMS and Ways to make Open Source Outreach | Open Source, Ruby on Rails, web,CMS, Software outreach  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1O6XvQKJVRwDjP6u6MGIBZjer2C2OssvJz9QqZfjzAFw/edit?usp=sharing) |
+| 1:05 | The Plots2 CMS and Open Source Outreach  | [Ananya Maiti](https://github.com/ananyo2012)  |  About the publiclab.org CMS and Ways to make Open Source Outreach | Open Source, Ruby on Rails, web,CMS, Software outreach  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1O6XvQKJVRwDjP6u6MGIBZjer2C2OssvJz9QqZfjzAFw/edit?usp=sharing) |
 | 1:10 | Cloud Computing and Good Governance  | [Raj Kumar Maurya](https://github.com/raj-maurya)  |  Cloud computing acting as a resource for innovations.  | Open Source, research, Governance  |  Session Links | [Session Slides](https://drive.google.com/drive/folders/0B7OsE86fzjU-dm03Qms2cDkxaTA?usp=sharing) |
 | 1:15 | Best practices in Backend Development   | [Jayanth Chandra](https://github.com/jayanthchandra)| Outlines the best development practices for Backend Developement | Startups |  Session Links | Session Slides |
 | 1:20 | Introducing Gnowbe  | [Roslina Chai](https://github.com/gnowbe1) |  Technology That Augments Learning Experiences | Startup  |  Session Links | Session Slides |
@@ -55,7 +55,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 2:10 | My journey with Open Event Project and CodeHeat | [Shubham Padia](https://github.com/shubham-padia)  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | [Session slides](https://drive.google.com/file/d/0B4QOPz1jM7jQTzVtNERQVkRPVGM/view?usp=drivesdk) |
 ***
 
-###Lightning Talks - Sunday Day 3 (Blockchain and Co.)###
+### Lightning Talks - Sunday Day 3 (Blockchain and Co.)
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 2:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | [Gaurang Torvekar](https://github.com/gaurangtorvekar)  |   | Blockchain, Validation  |  Session Links | Session Slides |
