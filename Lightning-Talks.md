@@ -59,4 +59,5 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 2:30 | Attores -  documents and certificates on the blockchain using Smart Contracts technology | [Gaurang Torvekar](https://github.com/gaurangtorvekar)  |   | Blockchain, Validation  |  Session Links | Session Slides |
-| 2:45 |  COMIT - super blockchain network that allows for instant transactions which are enforced using off-chain smart contracts | [Toby Hoenisch](https://github.com/tobyai)  |   | Session Tags  |  Session Links | Session Slides |
+| 2:40 |  COMIT - super blockchain network that allows for instant transactions which are enforced using off-chain smart contracts | [Toby Hoenisch](https://github.com/tobyai)  |   | Blockchain Transactions  |  Session Links | Session Slides |
+| 2:50 |  How every Enterprise can have its own Blockchain Lab | [Floyd DCosta](https://www.linkedin.com/in/floyddcosta)  |   | Blockchain, Enterprise  |  Session Links | Session Slides |
