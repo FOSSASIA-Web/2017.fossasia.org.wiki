@@ -1,1 +1,1 @@
-[FOSSASIA](http://fossasia.org) | [Blog](http://blog.fossasia.org) | [Summit 2017](http://2017.fossasia.org) | [Full Schedule](2017.fossasia.org/tracks.html)
+[FOSSASIA](http://fossasia.org) | [Blog](http://blog.fossasia.org) | [Summit 2017](http://2017.fossasia.org) | [Full Schedule](http://2017.fossasia.org/tracks.html)
