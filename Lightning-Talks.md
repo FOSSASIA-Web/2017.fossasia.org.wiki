@@ -36,7 +36,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 |---|---|---|---|---|---|---|
 | 12:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 12:45 | Developing RV32G Processor model  | [Pavani Tripathi](https://github.com/Pavani14)  | GSoC'16 Project  | OpenSource, Computer Architecture |  Session Links | Session Slides |
-| 12:50 | FreedomBox | [Nikhil Rayaprolu](https://github.com/nikhilrayaprolu)  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | [Session Slides](https://drive.google.com/file/d/0B51VSnCzGPLfZGpiendMT2RUTm8/view?usp=sharing) |
+| 12:50 | FreedomBox | [Nikhil Rayaprolu](https://github.com/nikhilrayaprolu)  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | [Session Slides](https://drive.google.com/file/d/0B51VSnCzGPLfM3lYb09MTWFkNXM/view?usp=sharing) |
 | 12:55 | Requirements Bazaar  | [István Koren](https://github.com/istvank)  | Connecting End Users with Developers | Innovation, End Users  |  [requirements-bazaar.org](https://requirements-bazaar.org) | [Session Slides](http://dbis.rwth-aachen.de/~koren/ReqBaz.FOSSASIA.2017-03-18.pdf) |
 | 1:00 | Code Injection in android  | [Mohammad Umair](https://github.com/omerjerk)  |  How the behaviour of an existing apk can be modified | android, hacking, reverse engineering  |  Session Links | Session Slides |
 | 1:05 | The Plots2 CMS and Open Source Outreach  | [Ananya Maiti](https://github.com/ananyo2012)  |  About the publiclab.org CMS and Ways to make Open Source Outreach | Open Source, Ruby on Rails, web,CMS, Software outreach  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1O6XvQKJVRwDjP6u6MGIBZjer2C2OssvJz9QqZfjzAFw/edit?usp=sharing) |
