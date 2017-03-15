@@ -53,7 +53,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 2:00 | The Iota of IoT  | [Prabhanshu Attri](https://github.com/PrabhanshuAttri)  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  |  Session Links | Session Slides |
 | 2:05 | CodeHeat experience | [Mayank Tripathi](https://github.com/mayank408)  | Susi AI and android app | Susi Android, Fossasia, Codeheat, Open Source  |  Session Links | Session Slides |
 | 2:10 | My journey with Open Event Project and CodeHeat | [Shubham Padia](https://github.com/shubham-padia)  | My Experience in CodeHeat Contest and as a developer with Fossasia | Open Event, Fossasia, Codeheat, Open Source  |  Session Links | [Session slides](https://drive.google.com/file/d/0B4QOPz1jM7jQTzVtNERQVkRPVGM/view?usp=drivesdk) |
-| 2:15 | Health Monitoring System | [Yana Agun Siswanto](https://github.com/bekicot)  | Realtime Health Monitoring System With IOT And The Clouds | IOT, SAAS, Healthcare  |  Session Links | [Session slides]() |
+| 2:15 | Health Monitoring System | [Yana Agun Siswanto](https://github.com/bekicot)  | Realtime Health Monitoring System With IOT And The Clouds | IOT, SAAS, Healthcare  |  Session Links | [Session slides](https://docs.google.com/presentation/d/1oui6Ez3Ih6b6irtoKL9lH6w5TCeS3qc0yEFRXqTC6oM/edit?usp=sharing) |
 ***
 
 ### Lightning Talks - Sunday Day 3 (Blockchain and Co.)
