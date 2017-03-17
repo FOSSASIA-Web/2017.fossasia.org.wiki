@@ -11,7 +11,7 @@ Lightning talk sessions are taking place on Saturday/Day 2 (general lightning ta
 
 The lightning talks on Saturday have a slot of 5 minutes including setup. The blockchain talks have 10 minutes including setup on Sunday.
 
-On Saturday sessions start at 12:45 pm and end at 2:05 pm. On Sunday sessions start at 2:30pm until 3:00pm.
+On Saturday sessions start at 12:40 pm. On Sunday sessions start at 2:30pm.
 
 ## Registration
 Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
