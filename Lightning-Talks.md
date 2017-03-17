@@ -34,7 +34,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ### Lightning Talks - Saturday Day 2 (Mixed Track/Different Topics)
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 12:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:40 | hillhacks 2017  | [Philip Paeps](https://github.com/ppaeps)  |  Hacking and making in the Himalayas | Untagged session |  [hillhacks 2017](https://hillhacks.in/) | [Session slides](https://trouble.is/~philip/20170312-hh-fossasia.pdf) |
 | 12:45 | Developing RV32G Processor model  | [Pavani Tripathi](https://github.com/Pavani14)  | GSoC'16 Project  | OpenSource, Computer Architecture |  Session Links | Session Slides |
 | 12:50 | FreedomBox | [Nikhil Rayaprolu](https://github.com/nikhilrayaprolu)  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | [Session Slides](https://drive.google.com/file/d/0B51VSnCzGPLfM3lYb09MTWFkNXM/view?usp=sharing) |
 | 12:55 | Requirements Bazaar  | [István Koren](https://github.com/istvank)  | Connecting End Users with Developers | Innovation, End Users  |  [requirements-bazaar.org](https://requirements-bazaar.org) | [Session Slides](http://dbis.rwth-aachen.de/~koren/ReqBaz.FOSSASIA.2017-03-18.pdf) |
@@ -47,7 +47,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | 1:30 | DigiKam  | [Swati Lodha](https://github.com/swatilodha)  | GSoC'16 project  | Open Source  |  Session Links | Session Slides |
 | 1:35 | FOSS For Society  | [Surit Babu Aryal](https://github.com/surit)  |  FOSS for everyone | FOSS | Session Links | [Session Slides](https://drive.google.com/drive/folders/0B1oWu_SOq8wwVWpSRUpqMUhSRVE?usp=sharing)
 | 1:40 | Ubuntu Mirroring  | [Daniel J Blueman](https://github.com/dblueman)  | Many countries don't have Ubuntu mirrors, and we can help! | Linux, Ubuntu, FOSS |  |  |
-| 1:45 | hillhacks 2017  | [Philip Paeps](https://github.com/ppaeps)  |  Hacking and making in the Himalayas | Untagged session |  [hillhacks 2017](https://hillhacks.in/) | [Session slides](https://trouble.is/~philip/20170312-hh-fossasia.pdf) |
+| 1:45 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 1:50 | Brave Browser & Communities  | [Akshay Tiwari](https://github.com/AkshayTiwari)  |  Introduction to Brave Browser and its mission to make the web experience better! | Open Source,Brave Browser, MicroPayments  |  [brave.com](www.brave.com) | [Slides](goo.gl/1vnHTs) |
 | 1:55 | Introducing Gdeploy | [Devyani Kota](https://github.com/devyanikota)  |  Introduction to an Ansible based tool:gdeploy and its purpose to make distributed storage filesystems better! | Open Source, Distributed Storage Filesystems  |  Session Links | [Session Slides](https://docs.google.com/presentation/d/1vTOjMePRmu0x9ztfNfkCGWtdIqxm6FSPU6iSQ2_THLI/edit?usp=sharing) |
 | 2:00 | The Iota of IoT  | [Prabhanshu Attri](https://github.com/PrabhanshuAttri)  |  Introduction to Internet of things, raspberry pi and beacons | IoT, Raspberry Pi, Beacon, PyBeacon  | [PyBeacon](https://github.com/nirmankarta/PyBeacon) | [Session Slides](https://prabhanshuattri.github.io/data/talks/iotaOfIot.pdf) |
