@@ -35,7 +35,7 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 12:40 | hillhacks 2017  | [Philip Paeps](https://github.com/ppaeps)  |  Hacking and making in the Himalayas | Untagged session |  [hillhacks 2017](https://hillhacks.in/) | [Session slides](https://trouble.is/~philip/20170312-hh-fossasia.pdf) |
-| 12:45 | Developing RV32G Processor model  | [Pavani Tripathi](https://github.com/Pavani14)  | GSoC'16 Project  | OpenSource, Computer Architecture |  Session Links | [Session Slides](https://goo.gl/FVo8RY) |
+| 12:45 | Developing RV32G Processor model  | [Pavani Tripathi](https://github.com/Pavani14)  | GSoC'16 Project  | OpenSource, Computer Architecture |  Session Links | [Session Slides](https://goo.gl/9gWsDU) |
 | 12:50 | FreedomBox | [Nikhil Rayaprolu](https://github.com/nikhilrayaprolu)  |  Privacy Issues in the internet | OpenSource , Privacy  |  Session Links | [Session Slides](https://drive.google.com/file/d/0B51VSnCzGPLfM3lYb09MTWFkNXM/view?usp=sharing) |
 | 12:55 | Requirements Bazaar  | [István Koren](https://github.com/istvank)  | Connecting End Users with Developers | Innovation, End Users  |  [requirements-bazaar.org](https://requirements-bazaar.org) | [Session Slides](http://dbis.rwth-aachen.de/~koren/ReqBaz.FOSSASIA.2017-03-18.pdf) |
 | 1:00 | Code Injection in android  | [Mohammad Umair](https://github.com/omerjerk)  |  How the behaviour of an existing apk can be modified | android, hacking, reverse engineering  |  Session Links | Session Slides |
