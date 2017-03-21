@@ -3,3 +3,5 @@
 [Tickets](http://2017.fossasia.org/tickets)
 
 [Blog](http://blog.fossasia.org/)
+
+[[Wish List|Wish List]]
